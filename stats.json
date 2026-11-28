@@ -2,21 +2,21 @@
   "1178054988266737784": {
     "guild_id": 1178054988266737784,
     "guild_name": "Pee House",
-    "total_members": 1518,
-    "human_members": 1505,
-    "online_members": 89,
+    "total_members": 1519,
+    "human_members": 1506,
+    "online_members": 101,
     "verified_members": 400,
     "verified_accounts": 411,
     "alt_accounts_collapsed": 11,
-    "unique_members": 1491,
-    "unverified_members": 1091,
+    "unique_members": 1492,
+    "unverified_members": 1092,
     "bot_members": 13,
     "voice_members": 0,
     "presence": {
-      "online": 28,
-      "idle": 46,
-      "dnd": 15,
-      "offline": 1416
+      "online": 35,
+      "idle": 50,
+      "dnd": 16,
+      "offline": 1405
     },
     "activity": {
       "recent_24h": 33,
@@ -24,7 +24,7 @@
       "recent_30d": 119,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-11-28T14:10:37.147743+00:00",
+    "last_updated": "2026-11-28T14:23:22.732584+00:00",
     "invite_url": "https://discord.gg/eKFEbY2Jmj"
   },
   "1178207186942435348": {
@@ -32,7 +32,7 @@
     "guild_name": "Moderation Station",
     "total_members": 22,
     "human_members": 21,
-    "online_members": 1,
+    "online_members": 2,
     "verified_members": 0,
     "verified_accounts": 0,
     "alt_accounts_collapsed": 0,
@@ -43,8 +43,8 @@
     "presence": {
       "online": 0,
       "idle": 0,
-      "dnd": 1,
-      "offline": 20
+      "dnd": 2,
+      "offline": 19
     },
     "activity": {
       "recent_24h": 8,
@@ -52,6 +52,6 @@
       "recent_30d": 13,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-11-28T14:10:37.150752+00:00"
+    "last_updated": "2026-11-28T14:23:22.735643+00:00"
   }
 }
