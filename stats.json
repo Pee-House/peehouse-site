@@ -4,7 +4,7 @@
     "guild_name": "Pee House",
     "total_members": 1562,
     "human_members": 1549,
-    "online_members": 118,
+    "online_members": 114,
     "verified_members": 416,
     "verified_accounts": 426,
     "alt_accounts_collapsed": 10,
@@ -13,10 +13,10 @@
     "bot_members": 13,
     "voice_members": 0,
     "presence": {
-      "online": 42,
-      "idle": 47,
-      "dnd": 29,
-      "offline": 1431
+      "online": 43,
+      "idle": 45,
+      "dnd": 26,
+      "offline": 1435
     },
     "activity": {
       "recent_24h": 28,
@@ -24,7 +24,7 @@
       "recent_30d": 121,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-08T15:52:12.986328+00:00",
+    "last_updated": "2026-12-08T16:03:49.327516+00:00",
     "invite_url": "https://discord.gg/qNPkSkqk4p"
   },
   "1178207186942435348": {
@@ -32,7 +32,7 @@
     "guild_name": "Moderation Station",
     "total_members": 22,
     "human_members": 21,
-    "online_members": 5,
+    "online_members": 6,
     "verified_members": 0,
     "verified_accounts": 0,
     "alt_accounts_collapsed": 0,
@@ -43,8 +43,8 @@
     "presence": {
       "online": 0,
       "idle": 1,
-      "dnd": 4,
-      "offline": 16
+      "dnd": 5,
+      "offline": 15
     },
     "activity": {
       "recent_24h": 7,
@@ -52,6 +52,6 @@
       "recent_30d": 13,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-08T15:52:12.991864+00:00"
+    "last_updated": "2026-12-08T16:03:49.344068+00:00"
   }
 }
