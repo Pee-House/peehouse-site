@@ -13,9 +13,9 @@
     "bot_members": 13,
     "voice_members": 0,
     "presence": {
-      "online": 30,
-      "idle": 46,
-      "dnd": 18,
+      "online": 21,
+      "idle": 53,
+      "dnd": 20,
       "offline": 1465
     },
     "activity": {
@@ -24,7 +24,7 @@
       "recent_30d": 124,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-10T12:00:50.621296+00:00",
+    "last_updated": "2026-12-10T12:20:50.633552+00:00",
     "invite_url": "https://discord.gg/ck9nYaqY6R"
   },
   "1178207186942435348": {
@@ -32,7 +32,7 @@
     "guild_name": "Moderation Station",
     "total_members": 22,
     "human_members": 21,
-    "online_members": 5,
+    "online_members": 4,
     "verified_members": 0,
     "verified_accounts": 0,
     "alt_accounts_collapsed": 0,
@@ -43,8 +43,8 @@
     "presence": {
       "online": 1,
       "idle": 1,
-      "dnd": 3,
-      "offline": 16
+      "dnd": 2,
+      "offline": 17
     },
     "activity": {
       "recent_24h": 7,
@@ -52,6 +52,6 @@
       "recent_30d": 13,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-10T12:00:50.624285+00:00"
+    "last_updated": "2026-12-10T12:20:50.636554+00:00"
   }
 }
