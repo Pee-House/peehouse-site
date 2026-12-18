@@ -2,29 +2,29 @@
   "1178054988266737784": {
     "guild_id": 1178054988266737784,
     "guild_name": "Pee House",
-    "total_members": 1588,
-    "human_members": 1575,
-    "online_members": 150,
-    "verified_members": 429,
-    "verified_accounts": 439,
+    "total_members": 1587,
+    "human_members": 1574,
+    "online_members": 149,
+    "verified_members": 428,
+    "verified_accounts": 438,
     "alt_accounts_collapsed": 10,
-    "unique_members": 1562,
+    "unique_members": 1561,
     "unverified_members": 1133,
     "bot_members": 13,
     "voice_members": 0,
     "presence": {
-      "online": 60,
+      "online": 59,
       "idle": 59,
       "dnd": 31,
       "offline": 1425
     },
     "activity": {
-      "recent_24h": 29,
-      "recent_7d": 64,
+      "recent_24h": 30,
+      "recent_7d": 65,
       "recent_30d": 120,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-18T21:29:36.482705+00:00",
+    "last_updated": "2026-12-18T21:49:36.452357+00:00",
     "invite_url": "https://discord.gg/ryG2byzGnt"
   },
   "1178207186942435348": {
@@ -47,11 +47,11 @@
       "offline": 14
     },
     "activity": {
-      "recent_24h": 7,
-      "recent_7d": 11,
-      "recent_30d": 14,
+      "recent_24h": 8,
+      "recent_7d": 12,
+      "recent_30d": 15,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-18T21:29:36.484705+00:00"
+    "last_updated": "2026-12-18T21:49:36.454864+00:00"
   }
 }
