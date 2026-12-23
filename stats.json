@@ -13,9 +13,9 @@
     "bot_members": 13,
     "voice_members": 1,
     "presence": {
-      "online": 55,
-      "idle": 43,
-      "dnd": 32,
+      "online": 53,
+      "idle": 46,
+      "dnd": 31,
       "offline": 1463
     },
     "activity": {
@@ -24,7 +24,7 @@
       "recent_30d": 119,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-23T01:09:31.846352+00:00",
+    "last_updated": "2026-12-23T01:16:13.044279+00:00",
     "invite_url": "https://discord.gg/9Vknbz4ZeA"
   },
   "1178207186942435348": {
@@ -52,6 +52,6 @@
       "recent_30d": 14,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-23T01:09:31.869013+00:00"
+    "last_updated": "2026-12-23T01:16:13.072094+00:00"
   }
 }
