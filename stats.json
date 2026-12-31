@@ -4,7 +4,7 @@
     "guild_name": "Pee House",
     "total_members": 1635,
     "human_members": 1622,
-    "online_members": 125,
+    "online_members": 139,
     "verified_members": 447,
     "verified_accounts": 457,
     "alt_accounts_collapsed": 10,
@@ -13,18 +13,18 @@
     "bot_members": 13,
     "voice_members": 0,
     "presence": {
-      "online": 45,
-      "idle": 55,
-      "dnd": 25,
-      "offline": 1497
+      "online": 54,
+      "idle": 56,
+      "dnd": 29,
+      "offline": 1483
     },
     "activity": {
-      "recent_24h": 25,
+      "recent_24h": 24,
       "recent_7d": 66,
       "recent_30d": 122,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-31T16:09:25.229474+00:00",
+    "last_updated": "2026-12-31T16:28:30.152301+00:00",
     "invite_url": "https://discord.gg/SrkXXTWG2P"
   },
   "1178207186942435348": {
@@ -52,6 +52,6 @@
       "recent_30d": 15,
       "source": "exp.last_activity"
     },
-    "last_updated": "2026-12-31T16:09:25.231462+00:00"
+    "last_updated": "2026-12-31T16:28:30.157311+00:00"
   }
 }
